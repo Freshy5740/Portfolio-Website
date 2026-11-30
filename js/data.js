@@ -32,7 +32,7 @@ window.PORTFOLIO = {
       { label: "LinkedIn", url: "https://www.linkedin.com/in/alexander-palmieri-bb5010300/" },
       { label: "GitHub", url: "https://github.com/Freshy5740" },
     ],
-    resumePdf: "", // e.g. "assets/resume.pdf"; leave blank to hide the button. Don't upload one with your phone number.
+    resumePdf: "assets/Alex_Palmieri_Resume.pdf", // leave blank to hide the button. Never upload one with your phone number.
   },
 
   about: [
@@ -85,7 +85,8 @@ window.PORTFOLIO = {
      model   : path to an .stl export → interactive 3D viewer
      embed   : public Onshape / Sketchfab / Fusion 360 embed URL
      links   : [{ label, url }] buttons under the card
-     placeholder: "code" shows a code icon instead of the CAD wireframe when there's no image */
+     placeholder: "code" shows a code icon instead of the CAD wireframe when there's no image
+     mediaBg : backdrop color behind the images (default is Onshape's dark gray) */
   projects: [
     {
       title: "Smart Self-Sorting Trash Can",
@@ -126,10 +127,9 @@ window.PORTFOLIO = {
       ],
       details: ["Final cost: $110 for the complete follower arm"],
       images: [
-        { src: "assets/img/xproject-arm-front.jpg", caption: "Finished follower arm, front view" },
-        { src: "assets/img/xproject-arm-side.jpg", caption: "Side view" },
-        { src: "assets/img/xproject-arm-rear.jpg", caption: "Rear view" },
+        { src: "assets/img/xproject-follower-arm.png", caption: "Finished follower arm: front, side and rear views" },
       ],
+      mediaBg: "#ffffff",
       model: "",
       embed: "",
       links: [],

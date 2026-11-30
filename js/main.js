@@ -138,7 +138,7 @@
       const links = (p.links || []).filter((l) => l.url);
       return `
       <article class="card cad-card">
-        <div class="cad-media${first ? " has-img" : ""}">
+        <div class="cad-media${first ? " has-img" : ""}"${p.mediaBg ? ` style="background:${esc(p.mediaBg)}"` : ""}>
           <div class="cad-stage">${stage}</div>
           ${p.tool ? `<span class="tool-badge">${txt(p.tool)}</span>` : ""}
           ${p.model || p.embed ? `<button class="btn btn-sm view-3d" type="button" data-i="${i}">Rotate in 3D</button>` : ""}
