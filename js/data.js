@@ -40,14 +40,6 @@ window.PORTFOLIO = {
     "I'm most interested in robotics and engineering management: getting a design, a budget and a team to line up. Outside of class I work the grill at Hello Bistro and build Runway, a budgeting app for students.",
   ],
 
-  // Big numbers shown under the About text.
-  highlights: [
-    { num: "$42K", label: "Robotics budget co-managed" },
-    { num: "12", label: "Students taught CAD" },
-    { num: "100+", label: "Units of blood collected" },
-    { num: "250+", label: "Volunteer hours" },
-  ],
-
   education: [
     {
       school: "University of Pittsburgh, Swanson School of Engineering",
@@ -106,7 +98,13 @@ window.PORTFOLIO = {
         "Met all of the project requirements",
         "The prototype shows the full user experience at small scale: drop an item in and watch it get sorted",
       ],
-      images: [], // TODO: add prototype photos (assets/img/...) when you have them
+      // Final prototype photo goes here later: put it first so it becomes the cover image.
+      images: [
+        { src: "assets/img/trash-can-concept-sketch.jpg", caption: "Concept sketch: self-sorting trash can with a viewing window (9 × 5 × 5 in)" },
+        { src: "assets/img/trash-can-idea-gamified-app.jpg", caption: "Other idea: a recycling app where you scan items, earn points and climb a leaderboard" },
+        { src: "assets/img/trash-can-idea-leaderboard-currency.jpg", caption: "Other ideas: a club recycling leaderboard and \"Pitt Buck\" reward currency" },
+      ],
+      mediaBg: "#ffffff",
       model: "",
       embed: "",
       links: [],

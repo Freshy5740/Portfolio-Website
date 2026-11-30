@@ -90,9 +90,6 @@
     $("#about-body").innerHTML = `
       <div>
         <div class="about-text">${D.about.map((para) => `<p>${txt(para)}</p>`).join("")}</div>
-        <div class="highlights">
-          ${(D.highlights || []).map((h) => `<div class="card stat"><div class="num">${esc(h.num)}</div><div class="lbl">${esc(h.label)}</div></div>`).join("")}
-        </div>
       </div>
       <div>
         <div class="card edu-card">
@@ -378,7 +375,7 @@
     const links = (p.links || []).filter((l) => l.url);
     $("#contact").innerHTML = `
       <div class="card contact-box">
-        <span class="section-num">07 // Contact</span>
+        <span class="section-num">Contact</span>
         <h2>Let's build something.</h2>
         <p>${p.seeking ? txt(p.seeking) : "Always happy to talk engineering, projects, or opportunities."}</p>
         <div class="cta">

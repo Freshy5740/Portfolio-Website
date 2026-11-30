@@ -200,7 +200,6 @@ section { padding: 96px 0 16px; }
 /* ---------- about ---------- */
 .about-grid { display: grid; gap: 36px; grid-template-columns: 1.4fr 1fr; }
 .about-text p { margin: 0 0 18px; font-size: 18px; color: var(--body); }
-.highlights { display: grid; gap: 12px; margin-top: 28px; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
 .edu-card { padding: 22px; margin-bottom: 28px; border-color: rgba(255, 184, 28, .35); }
 .edu + .edu { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
 .edu-card .school { font-size: 17px; font-weight: 600; line-height: 1.35; }
