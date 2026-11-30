@@ -47,11 +47,6 @@ window.PORTFOLIO = {
       when: "Expected May 2030",
     },
     {
-      school: "Community College of Allegheny County",
-      detail: "Dual Enrollment · Software Development Certificate",
-      when: "",
-    },
-    {
       school: "North Catholic High School",
       detail: "Diploma · Dean's List & Honor Roll · AP Physics 1, Chemistry, U.S. History, World History",
       when: "2026",
@@ -294,7 +289,7 @@ window.PORTFOLIO = {
         "North Catholic Dean's List & Honor Roll",
       ],
     },
-    { title: "Certifications & Training", items: ["Onshape Fundamentals: CAD Certificate", "Software Development Certificate, CCAC", "FIRST Team 5740 Project Management Course", "FIRST Team 5740 Workshop Safety Training"] },
+    { title: "Certifications & Training", items: ["Onshape Fundamentals: CAD Certificate","FIRST Team 5740 Project Management Course", "FIRST Team 5740 Workshop Safety Training"] },
     { title: "Conferences & Events", items: ["Hosted 2 sessions, Three Rivers Educational Technology Conference", "Pittsburgh Robotics Network Discovery Day (2022, 2023, 2024)"] },
   ],
 };
