@@ -198,7 +198,7 @@ window.PORTFOLIO = {
     soft: [
       { name: "Leadership", evidence: "Taught CAD to 25+ underclassmen, ran freshman trainings and recruiting meetings for my robotics team, and founded my high school's first blood drive." },
       { name: "Communication", evidence: "Taught people how to advocate and get involved in their communities at PACT, met with 12 state representatives about STEM education, and hosted 2 sessions at the Three Rivers Educational Technology Conference." },
-      { name: "Project Management", evidence: "Co-managed a $42,000 robotics budget, scheduled the speakers for a 60+ attendee advocacy conference, and kept builds on track with BOMs and machining lists." },
+      { name: "Project Management", evidence: "Managed a $42,000 robotics budget, scheduled the speakers for a 60+ attendee advocacy conference, and kept builds on track with BOMs and machining lists." },
       { name: "Teamwork", evidence: "Built a full robot with a student team in a 2-month season, and delivered a client project as an XProject team." },
       { name: "Self-Management", evidence: "On XProject, our team set its own goals and I taught myself what the work needed: parts research, design edits and documentation." },
       { name: "Working Under Pressure", evidence: "Cooking on a busy grill line at Hello Bistro while carrying a full first-year engineering course load." },
@@ -239,7 +239,7 @@ window.PORTFOLIO = {
         "Fabricated and helped design a full-size competition robot each season during an intensive 2-month build, using CNC machine shop tools and CAM software",
         "Modeled robots in Onshape as moving, constrained assemblies with complete machining lists and bills of materials",
         "Taught 25+ underclassmen in after-school CAD workshops covering Onshape and Autodesk Inventor",
-        "Co-managed a $42,000 team budget by maintaining sponsor relationships, bringing in new sponsors, and planning finances",
+        "Managed a $42,000 team budget by maintaining sponsor relationships, bringing in new sponsors, and planning finances",
         "Wrote the team's winning Sustainability Award essay and led efforts to track workshop waste and cut wasted power",
         "Coordinated the team's toy adaptation program, modifying toys for medically fragile children, and widened the range of items we could build by partnering with TOM",
         "Grew the team by planning recruiting meetings for prospective members and leading freshman trainings",
@@ -311,7 +311,7 @@ window.PORTFOLIO = {
       items: [
         { name: "FIRST Dean's List Finalist", detail: "FIRST's individual student leadership award. Each FRC team nominates two sophomores or juniors, and finalists are selected at the district or regional level." },
         { name: "Team Sustainability Award (FRC)", detail: "Recognizes a team built to last: people, finances and planet. I wrote the award essay, led workshop waste tracking and power saving, managed the budget and sponsors, and ran recruiting and freshman training." },
-        { name: "Rookie All-Star, Team 5740", detail: "Team 5740's recognition for its hardest-working, most promising first-year member." },
+        { name: "Rookie of the Year Award, Team 5740 (2023)", detail: "Team 5740's award for its hardest-working, most promising first-year member." },
         "Vitalant Blood Drive Scholarship",
         "North Catholic Dean's List & Honor Roll",
       ],
