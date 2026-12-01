@@ -143,10 +143,16 @@
         <div class="card-body">
           <div class="meta">${esc(p.when)}${p.context ? ` · ${txt(p.context)}` : ""}</div>
           <h3>${txt(p.title)}</h3>
-          ${p.role ? `<p class="role"><span class="role-label">My role</span>${txt(p.role)}</p>` : ""}
           <p>${txt(p.summary)}</p>
-          ${phases}
-          ${bullets(p.details)}
+          ${p.role || phases || (p.details && p.details.length) ? `
+          <details class="more">
+            <summary>My role, process &amp; results</summary>
+            <div class="more-body">
+              ${p.role ? `<p class="role"><span class="role-label">My role</span>${txt(p.role)}</p>` : ""}
+              ${phases}
+              ${bullets(p.details)}
+            </div>
+          </details>` : ""}
           <div class="chips">${chips(p.tags)}</div>
           ${links.length ? `<div class="proj-links">${links.map((l) => extLink(l.url, `${l.label} →`, "link")).join("")}</div>` : ""}
         </div>
@@ -387,6 +393,14 @@
   /* ---------- behavior ---------- */
   function wireUp() {
     document.addEventListener("click", (e) => { if (e.target.closest(".print-btn")) window.print(); });
+
+    // Printed resume should include every project's role and phases, even if collapsed on screen.
+    let closedForPrint = [];
+    window.addEventListener("beforeprint", () => {
+      closedForPrint = $$("details.more:not([open])");
+      closedForPrint.forEach((d) => (d.open = true));
+    });
+    window.addEventListener("afterprint", () => closedForPrint.forEach((d) => (d.open = false)));
 
     // Highlight the nav link for the section in view.
     const navLinks = $$(".nav-links a");

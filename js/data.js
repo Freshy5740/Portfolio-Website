@@ -76,7 +76,7 @@ window.PORTFOLIO = {
      mediaBg : backdrop color behind the images (default is Onshape's dark gray) */
   projects: [
     {
-      title: "Smart Self-Sorting Trash Can",
+      title: "Smart Self-Sorting Trash Can: BinSight",
       tool: "Low-fidelity prototype",
       when: "Fall 2026",
       context: "ENGR 0011 · Introduction to Engineering Analysis",
