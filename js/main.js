@@ -88,10 +88,8 @@
   /* ---------- about ---------- */
   function renderAbout() {
     $("#about-body").innerHTML = `
-      <div>
+      <div class="about-grid">
         <div class="about-text">${D.about.map((para) => `<p>${txt(para)}</p>`).join("")}</div>
-      </div>
-      <div>
         <div class="card edu-card">
           <div class="subhead">Education</div>
           ${D.education.map((e, i) => `
@@ -101,7 +99,8 @@
               ${e.when || (i === 0 && D.profile.gpa) ? `<div class="meta">${[e.when, i === 0 && D.profile.gpa ? `GPA ${D.profile.gpa}` : ""].filter(Boolean).map(esc).join(" · ")}</div>` : ""}
             </div>`).join("")}
         </div>
-        <div class="timeline-wrap">
+      </div>
+      <div class="timeline-wrap">
           <div class="subhead">Milestones</div>
           <ol class="timeline">
             ${D.journey.milestones.map((m) => `
@@ -111,7 +110,6 @@
                 ${m.detail ? `<div class="detail">${txt(m.detail)}</div>` : ""}
               </li>`).join("")}
           </ol>
-        </div>
       </div>`;
   }
 

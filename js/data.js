@@ -57,11 +57,11 @@ window.PORTFOLIO = {
   journey: {
     start: "2026-08-24",
     end: "2030-05-01",
-    milestones: [
-      { when: "Fall 2026", title: "Completed an XProject", detail: "Costed out a $110 robotic follower arm so students in a course can afford to build one." },
-      { when: "Aug 2026", title: "Started at Pitt Swanson", detail: "Mechanical engineering, Class of 2030. Started as a grill cook at Hello Bistro the same month." },
-      { when: "2026", title: "Graduated North Catholic High School", detail: "Dean's List & Honor Roll." },
+    milestones: [ // oldest first: shown left to right
       { when: "2022", title: "Joined FIRST Robotics Team 5740", detail: "Four years of design, fabrication, outreach and team leadership." },
+      { when: "2026", title: "Graduated North Catholic High School", detail: "Dean's List & Honor Roll." },
+      { when: "Aug 2026", title: "Started at Pitt Swanson", detail: "Mechanical engineering, Class of 2030. Started as a grill cook at Hello Bistro the same month." },
+      { when: "Fall 2026", title: "Completed an XProject", detail: "Costed out a $110 robotic follower arm so students in a course can afford to build one." },
     ],
   },
 
@@ -196,9 +196,9 @@ window.PORTFOLIO = {
     // The "Shows up in" line is built automatically from any experience
     // whose `skills` list uses the same name.
     soft: [
-      { name: "Leadership", evidence: "Taught CAD to 12 underclassmen, ran freshman trainings and recruiting meetings for my robotics team, and founded my high school's first blood drive." },
-      { name: "Communication", evidence: "Met with 12 state representatives about STEM education and hosted 2 sessions at the Three Rivers Educational Technology Conference." },
-      { name: "Project Management", evidence: "Co-managed a $42,000 robotics budget, kept our sponsors and brought in new ones, and kept builds on track with BOMs and machining lists." },
+      { name: "Leadership", evidence: "Taught CAD to 25+ underclassmen, ran freshman trainings and recruiting meetings for my robotics team, and founded my high school's first blood drive." },
+      { name: "Communication", evidence: "Taught people how to advocate and get involved in their communities at PACT, met with 12 state representatives about STEM education, and hosted 2 sessions at the Three Rivers Educational Technology Conference." },
+      { name: "Project Management", evidence: "Co-managed a $42,000 robotics budget, scheduled the speakers for a 60+ attendee advocacy conference, and kept builds on track with BOMs and machining lists." },
       { name: "Teamwork", evidence: "Built a full robot with a student team in a 2-month season, and delivered a client project as an XProject team." },
       { name: "Self-Management", evidence: "On XProject, our team set its own goals and I taught myself what the work needed: parts research, design edits and documentation." },
       { name: "Working Under Pressure", evidence: "Cooking on a busy grill line at Hello Bistro while carrying a full first-year engineering course load." },
@@ -237,13 +237,25 @@ window.PORTFOLIO = {
       bullets: [
         "Fabricated and helped design a full-size competition robot each season during an intensive 2-month build, using CNC machine shop tools and CAM software",
         "Modeled robots in Onshape as moving, constrained assemblies with complete machining lists and bills of materials",
-        "Taught 12 underclassmen in after-school CAD workshops covering Onshape and Autodesk Inventor",
+        "Taught 25+ underclassmen in after-school CAD workshops covering Onshape and Autodesk Inventor",
         "Co-managed a $42,000 team budget by maintaining sponsor relationships, bringing in new sponsors, and planning finances",
         "Wrote the team's winning Sustainability Award essay and led efforts to track workshop waste and cut wasted power",
         "Grew the team by planning recruiting meetings for prospective members and leading freshman trainings",
-        "Planned STEM outreach events reaching thousands of people and a statewide advocacy conference (30+ attendees) that met with 12 state representatives",
+        "Planned STEM outreach events reaching thousands of people, and met with 12 state representatives to advocate for STEM education legislation",
       ],
       skills: ["Leadership", "Communication", "Project Management", "Teamwork"],
+    },
+    {
+      role: "Conference Planner (Volunteer)",
+      org: "SASA · PACT, Pennsylvania Advocacy Conference of Technology",
+      when: "TODO: years (e.g. 2024 – 2025)",
+      type: "volunteer",
+      bullets: [
+        "Planned PACT, a statewide advocacy conference held in Harrisburg, with 60+ attendees over 2 years",
+        "Scheduled the conference's speakers",
+        "Taught attendees how to be advocates and get involved in their communities",
+      ],
+      skills: ["Leadership", "Communication", "Project Management"],
     },
     {
       role: "Founder",
