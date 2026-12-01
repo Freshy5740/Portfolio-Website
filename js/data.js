@@ -93,13 +93,15 @@ window.PORTFOLIO = {
         "Met all of the project requirements",
         "The prototype shows the full user experience at small scale: drop an item in and watch it get sorted",
       ],
-      // Final prototype photo goes here later: put it first so it becomes the cover image.
       images: [
+        { src: "assets/img/binsight-final-front.jpg", caption: "Final prototype: viewing window onto the recycling, compost and trash bins" },
+        { src: "assets/img/binsight-final-side.jpg", caption: "Final prototype: hand crank and side levers" },
+        { src: "assets/img/binsight-final-top.jpg", caption: "Final prototype from above, looking through the window at the conveyor belt" },
+        { src: "assets/img/binsight-final-inside.jpg", caption: "Inside the prototype: conveyor belt, sorting paddles and bins" },
         { src: "assets/img/trash-can-concept-sketch.jpg", caption: "Concept sketch: self-sorting trash can with a viewing window (9 × 5 × 5 in)" },
         { src: "assets/img/trash-can-idea-gamified-app.jpg", caption: "Other idea: a recycling app where you scan items, earn points and climb a leaderboard" },
         { src: "assets/img/trash-can-idea-leaderboard-currency.jpg", caption: "Other ideas: a club recycling leaderboard and \"Pitt Buck\" reward currency" },
       ],
-      mediaBg: "#ffffff",
       model: "",
       embed: "",
       links: [],
